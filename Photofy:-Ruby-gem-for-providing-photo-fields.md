@@ -25,6 +25,7 @@ Add photo field(s) to model by adding lines like
 > * `collage_persisted?` : Gives true if provided file/data is stored on disk,
 > * `collage_store!` : To store provided file/data on disk,
 > * `collage_destroy!` : To destroy stored file/data from disk
+> * `collage_mark_for_deletion` : To mark delete which will be carried on after save
 
 * `photofy(:collage_sec, {parent_photo_field: :collage})`
 > * Automatically creates a collage_sec photo field from :collage parent field
